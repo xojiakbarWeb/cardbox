@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Platformasi</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-slate-50 min-h-screen font-sans">
+
+    <nav class="bg-white border-b border-slate-100 py-4 px-8 flex justify-between items-center shadow-sm sticky top-0 z-50">
+        <h1 class="text-xl font-bold text-blue-800">Blog Platform</h1>  
+        <div class="flex items-center gap-4">
+            <input type="text" id="search-input" placeholder="Qidirish..." class="border border-slate-300 rounded-lg px-4 py-2 text-sm w-64 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            <button id="dark-mode-btn" class="bg-slate-100 px-4 py-2 rounded-lg text-sm font-medium">🌙 Rejim</button>
+        </div>
+    </nav>
+
+    <div id="breadcrumb" class="max-w-7xl mx-auto px-4 mt-4 text-sm text-slate-500 font-medium">
+        Home > Blog
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+        
+        <main class="md:col-span-3 space-y-6">
+            <div id="loader" class="text-center py-12 hidden">Yuklanmoqda...</div>
+            <div id="content-area" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+
+            <div id="pagination" class="flex justify-between items-center bg-white p-4 rounded-xl shadow-sm border mt-6">
+                <button id="prev-btn" class="bg-slate-100 px-4 py-2 rounded-lg text-sm font-medium hover:bg-slate-200">⬅️ Oldingi</button>
+                <span id="page-num" class="text-sm font-bold text-slate-600">Sahifa: 1</span>
+                <button id="next-btn" class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-blue-700">Keyingi ➡️</button>
+            </div>
+        </main>
+
+        <aside class="md:col-span-1 space-y-6">
+            <div class="bg-white p-6 rounded-xl shadow-sm border">
+                <h3 class="font-bold text-blue-900 border-b pb-3 mb-4">Platforma Mualliflari</h3>
+                <ul id="authors-list" class="text-sm text-slate-600 space-y-3"></ul>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm border">
+                <h3 class="font-bold text-blue-900 border-b pb-3 mb-4">Oxirgi Postlar</h3>
+                <ul id="recent-posts" class="text-sm text-slate-600 space-y-3"></ul>
+            </div>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm border">
+                <h3 class="font-bold text-blue-900 border-b pb-3 mb-4">Kategoriyalar</h3>
+                <ul id="categories-list" class="text-sm text-slate-600 space-y-3">
+                    <li class="cursor-pointer hover:text-blue-600">Texnologiya</li>
+                    <li class="cursor-pointer hover:text-blue-600">Dasturlash</li>
+                    <li class="cursor-pointer hover:text-blue-600">Dizayn</li>
+                </ul>
+            </div>
+        </aside>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
